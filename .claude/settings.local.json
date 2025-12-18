@@ -6,7 +6,15 @@
       "Bash(gradlew.bat clean:*)",
       "Bash(findstr:*)",
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(cmd /c gradlew.bat --stop)",
+      "Bash(cmd /c gradlew.bat build --refresh-dependencies)",
+      "Bash(dir:*)",
+      "Bash(gradlew.bat tasks:*)"
     ]
   }
 }

@@ -5,13 +5,13 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:padding="24dp"
-    tools:context=".MainActivity">
+    tools:context=".LoginActivity">
 
     <TextView
         android:id="@+id/textViewWelcome"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="¡Bienvenido a la App de Atractivos Turísticos!"
+        android:text="¡Bienvenidos a La Brújula!"
         android:textSize="24sp"
         android:textStyle="bold"
         android:textAlignment="center"
@@ -42,6 +42,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/txtEstado" />
 
+<!--
     <Button
         android:id="@+id/btnIrHome"
         android:layout_width="wrap_content"
@@ -54,5 +55,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btnGoogle" />
+-->
 
 </androidx.constraintlayout.widget.ConstraintLayout>

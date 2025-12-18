@@ -18,10 +18,10 @@ import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.auth.GoogleAuthProvider
 
 
-class MainActivity : AppCompatActivity() {
+class LoginActivity : AppCompatActivity() {
 
     private lateinit var auth: FirebaseAuth
-    private lateinit var btnIrHome: Button
+//    private lateinit var btnIrHome: Button
     private lateinit var googleSignInClient: GoogleSignInClient
     private lateinit var btnGoogle: Button
     private lateinit var txtEstado: TextView
@@ -45,10 +45,10 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_main)
+        setContentView(R.layout.activity_login)
 
         // 1. Inicializar vistas
-        btnIrHome = findViewById(R.id.btnIrHome)
+//        btnIrHome = findViewById(R.id.btnIrHome)
         btnGoogle = findViewById(R.id.btnGoogle)
         txtEstado = findViewById(R.id.txtEstado)
 
@@ -68,10 +68,10 @@ class MainActivity : AppCompatActivity() {
             signInWithGoogle()
         }
 
-        btnIrHome.setOnClickListener {
+/*        btnIrHome.setOnClickListener {
             val intent = Intent(this, HomeActivity::class.java)
             startActivity(intent)
-        }
+        }*/
 
         // 5. Si ya hay un usuario logeado, ir directamente a HomeActivity
         val currentUser = auth.currentUser
@@ -126,7 +126,7 @@ class MainActivity : AppCompatActivity() {
             btnGoogle.setOnClickListener {
                 signOut()
             }
-            btnIrHome.isEnabled = true
+//            btnIrHome.isEnabled = true
         } else {
             // No hay usuario autenticado
             txtEstado.text = "No has iniciado sesión"
@@ -134,7 +134,7 @@ class MainActivity : AppCompatActivity() {
             btnGoogle.setOnClickListener {
                 signInWithGoogle()
             }
-            btnIrHome.isEnabled = false
+//            btnIrHome.isEnabled = false
         }
     }
 

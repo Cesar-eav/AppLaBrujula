@@ -29,7 +29,7 @@ class DetailActivity : AppCompatActivity() {
         if (currentUser == null) {
             // No hay usuario, redirigir a MainActivity
             Toast.makeText(this, "Debes iniciar sesión para ver los detalles", Toast.LENGTH_LONG).show()
-            val intent = Intent(this, MainActivity::class.java)
+            val intent = Intent(this, LoginActivity::class.java)
             startActivity(intent)
             finish()
             return
@@ -91,7 +91,7 @@ class DetailActivity : AppCompatActivity() {
         googleSignInClient.signOut().addOnCompleteListener(this) {
             Toast.makeText(this, "Sesión cerrada", Toast.LENGTH_SHORT).show()
             // Redirigir a MainActivity
-            val intent = Intent(this, MainActivity::class.java)
+            val intent = Intent(this, LoginActivity::class.java)
             startActivity(intent)
             finish() // Cerrar DetailActivity
         }

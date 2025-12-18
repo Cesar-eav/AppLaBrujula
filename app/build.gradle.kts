@@ -58,4 +58,7 @@ dependencies {
 
     // Google Sign-In
     implementation("com.google.android.gms:play-services-auth:21.4.0")
+
+    // Google Play Services Location (para FusedLocationProviderClient)
+    implementation("com.google.android.gms:play-services-location:21.0.1")
 }
