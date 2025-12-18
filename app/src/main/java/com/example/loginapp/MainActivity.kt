@@ -73,15 +73,18 @@ class MainActivity : AppCompatActivity() {
             startActivity(intent)
         }
 
-        // 5. Si ya hay un usuario logeado, actualizar UI
+        // 5. Si ya hay un usuario logeado, ir directamente a HomeActivity
         val currentUser = auth.currentUser
-        updateUI(currentUser)
-
-        // Log de prueba
-        if (auth.currentUser != null) {
-            Log.d("FirebaseTest", "Usuario actual: ${auth.currentUser?.email}")
+        if (currentUser != null) {
+            // Usuario ya tiene sesión, redirigir a HomeActivity
+            Log.d("FirebaseTest", "Usuario actual: ${currentUser.email}")
+            val intent = Intent(this, HomeActivity::class.java)
+            startActivity(intent)
+            finish() // Cerrar MainActivity
         } else {
-            Log.d("FirebaseTest", "No hay usuario logueado. Firebase OK.")
+            // No hay usuario, mostrar pantalla de login
+            Log.d("FirebaseTest", "No hay usuario logueado. Mostrando pantalla de login.")
+            updateUI(null)
         }
     }
 
@@ -97,11 +100,15 @@ class MainActivity : AppCompatActivity() {
         auth.signInWithCredential(credential)
             .addOnCompleteListener(this) { task ->
                 if (task.isSuccessful) {
-                    // Sign in exitoso, actualizar UI con la información del usuario
+                    // Sign in exitoso, redirigir a HomeActivity
                     Log.d("GoogleSignIn", "signInWithCredential:success")
                     val user = auth.currentUser
                     Toast.makeText(this, "Bienvenido ${user?.displayName}", Toast.LENGTH_SHORT).show()
-                    updateUI(user)
+
+                    // Redirigir a HomeActivity
+                    val intent = Intent(this, HomeActivity::class.java)
+                    startActivity(intent)
+                    finish() // Cerrar MainActivity para que no pueda volver con el botón atrás
                 } else {
                     // Si falla, mostrar mensaje al usuario
                     Log.w("GoogleSignIn", "signInWithCredential:failure", task.exception)
