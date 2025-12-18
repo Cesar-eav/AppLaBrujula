@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "206232454046",
+    "project_id": "intento20-ca41c",
+    "storage_bucket": "intento20-ca41c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206232454046:android:28d4f02ca4c538a4684c8f",
+        "android_client_info": {
+          "package_name": "com.example.intento21"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "206232454046-1psro7eto683rm6bt48hqpmmcb5kcpdv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.intento21",
+            "certificate_hash": "66f68bed2e04cac4d2ff448a3403d944f02299c3"
+          }
+        },
+        {
+          "client_id": "206232454046-vuk70qm9pasjd4nvifjf32b1bunfh5ao.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgpdX1FApCnzBUS4EQGFqfVYUvYGfIBKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "206232454046-vuk70qm9pasjd4nvifjf32b1bunfh5ao.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206232454046:android:2393872fa6722a35684c8f",
+        "android_client_info": {
+          "package_name": "com.example.loginapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "206232454046-vuk70qm9pasjd4nvifjf32b1bunfh5ao.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgpdX1FApCnzBUS4EQGFqfVYUvYGfIBKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "206232454046-vuk70qm9pasjd4nvifjf32b1bunfh5ao.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
